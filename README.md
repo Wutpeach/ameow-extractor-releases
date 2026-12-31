@@ -8,7 +8,11 @@ Extractor 是 Ameow 自研的免费可选组件，无需注册、付费或激活
 
 命令行可用 `ameow-cli --json extractor status` 查看状态。`ready` 为 `true` 表示组件文件已通过校验。`ameow-cli extractor update` 可在线安装、更新或恢复。若更新失败，有可用旧版时可以回退。若系统阻止运行，请保留安全设置，暂停使用组件。
 
-## 0.1.0 · 协议 1
+## 0.1.1 · 协议 1
+
+新增 Pinterest 视频和轮播解析。当同一条 Pin 包含多段视频时，Extractor 会核对你在 Ameow 中选择的那一段。无法确认时，不会默认选择第一段。
+
+使用这项功能需要 Ameow 0.6.1 或更高版本。Ameow 0.6.0 仍可使用抖音、小红书和微博解析。
 
 | 平台 | 文件 | 系统签名 |
 | --- | --- | --- |
@@ -17,4 +21,9 @@ Extractor 是 Ameow 自研的免费可选组件，无需注册、付费或激活
 
 应用用内置公钥验证 `extractor-v1.json` 的分离签名 `extractor-v1.json.sig`，再核对所选文件的大小与 SHA-256。系统仍会单独检查程序能否运行。
 
-本仓库分发编译成品与[第三方告知](notices/v0.1.0/NOTICE.md)，不提供组件项目源码。GitHub 自动生成的仓库归档无需安装。
+本仓库分发编译成品与第三方告知，不提供组件项目源码。GitHub 自动生成的仓库归档无需安装。
+
+## 第三方告知
+
+- [Extractor 0.1.1](notices/v0.1.1/NOTICE.md)
+- [Extractor 0.1.0](notices/v0.1.0/NOTICE.md)
